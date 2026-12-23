@@ -1,0 +1,311 @@
+{
+ "size": 1536,
+ "n": 1024,
+ "body": {
+  "head": {
+   "c": [
+    -455,
+    -20
+   ],
+   "r": [
+    138,
+    122
+   ],
+   "h": 58
+  },
+  "shoulder": [
+   -180,
+   -120
+  ],
+  "chest": [
+   -60,
+   -128
+  ],
+  "waist": [
+   75,
+   -138
+  ],
+  "hip": [
+   262,
+   -88
+  ],
+  "elbow": [
+   -92,
+   205
+  ],
+  "wrist": [
+   -240,
+   302
+  ],
+  "palm": [
+   -312,
+   346
+  ],
+  "knee": [
+   142,
+   205
+  ],
+  "ankle": [
+   405,
+   215
+  ],
+  "toe": [
+   505,
+   268
+  ],
+  "nape": [
+   -315,
+   -70
+  ]
+ },
+ "places": {
+  "tithing": {
+   "n": "The Tithing",
+   "p": [
+    -312,
+    346
+   ],
+   "r": 62
+  },
+  "pulse": {
+   "n": "The Pulse Stone",
+   "p": [
+    -222,
+    292
+   ],
+   "r": 16
+  },
+  "crook": {
+   "n": "Crook",
+   "p": [
+    -196,
+    150
+   ],
+   "r": 85
+  },
+  "chapel": {
+   "n": "Chapel of the Promise",
+   "p": [
+    -172,
+    92
+   ],
+   "r": 26
+  },
+  "harbour": {
+   "n": "Crook Harbour",
+   "p": [
+    -238,
+    184
+   ],
+   "r": 32
+  },
+  "elbowgate": {
+   "n": "Elbow Gate",
+   "p": [
+    -104,
+    110
+   ],
+   "r": 16
+  },
+  "nape": {
+   "n": "Nape Pass",
+   "p": [
+    -312,
+    -62
+   ],
+   "r": 30
+  },
+  "lidmere": {
+   "n": "Lidmere",
+   "p": [
+    -438,
+    24
+   ],
+   "r": 80
+  },
+  "sigh": {
+   "n": "The Sighing Hole",
+   "p": [
+    -404,
+    136
+   ],
+   "r": 26
+  },
+  "whorl": {
+   "n": "The Whorl",
+   "p": [
+    -512,
+    -62
+   ],
+   "r": 26
+  },
+  "tress": {
+   "n": "Tress Wood",
+   "p": [
+    -440,
+    -190
+   ],
+   "r": 120
+  },
+  "hob": {
+   "n": "Old Hob's Tree",
+   "p": [
+    -468,
+    -214
+   ],
+   "r": 24
+  },
+  "shoulder": {
+   "n": "Shoulderfell",
+   "p": [
+    -180,
+    -122
+   ],
+   "r": 60
+  },
+  "hermit": {
+   "n": "The High Hermitage",
+   "p": [
+    -180,
+    -122
+   ],
+   "r": 24
+  },
+  "rosary": {
+   "n": "The Rosary",
+   "p": [
+    20,
+    -226
+   ],
+   "r": 60
+  },
+  "ribgate": {
+   "n": "Ribgate",
+   "p": [
+    -22,
+    -98
+   ],
+   "r": 50
+  },
+  "quarry": {
+   "n": "The Red Quarry",
+   "p": [
+    40,
+    -52
+   ],
+   "r": 30
+  },
+  "well": {
+   "n": "The Well of Low",
+   "p": [
+    -88,
+    -22
+   ],
+   "r": 22
+  },
+  "button": {
+   "n": "The Button",
+   "p": [
+    108,
+    -22
+   ],
+   "r": 34
+  },
+  "laporchard": {
+   "n": "Lap Orchard",
+   "p": [
+    20,
+    60
+   ],
+   "r": 40
+  },
+  "watermill": {
+   "n": "Nan's Watermill",
+   "p": [
+    36,
+    128
+   ],
+   "r": 20
+  },
+  "fold": {
+   "n": "Dimmock's Fold",
+   "p": [
+    -30,
+    150
+   ],
+   "r": 22
+  },
+  "lapsands": {
+   "n": "Lap Sands",
+   "p": [
+    20,
+    236
+   ],
+   "r": 40
+  },
+  "kneller": {
+   "n": "Kneller's Mill",
+   "p": [
+    142,
+    205
+   ],
+   "r": 26
+  },
+  "keep": {
+   "n": "Haunch Keep",
+   "p": [
+    262,
+    -88
+   ],
+   "r": 50
+  },
+  "fen": {
+   "n": "Hamm Fen",
+   "p": [
+    300,
+    82
+   ],
+   "r": 56
+  },
+  "stilts": {
+   "n": "The Bee-Wife's Hut",
+   "p": [
+    318,
+    96
+   ],
+   "r": 14
+  },
+  "shin": {
+   "n": "Shinstrand",
+   "p": [
+    285,
+    222
+   ],
+   "r": 40
+  },
+  "sole": {
+   "n": "Sole Light",
+   "p": [
+    500,
+    262
+   ],
+   "r": 28
+  },
+  "seat": {
+   "n": "The Nine Askings",
+   "p": [
+    404,
+    -60
+   ],
+   "r": 26
+  },
+  "wreck": {
+   "n": "The Patience",
+   "p": [
+    390,
+    -164
+   ],
+   "r": 26
+  }
+ }
+}

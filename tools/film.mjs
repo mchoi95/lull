@@ -1,0 +1,9 @@
+// Films the real game, one frame at a time. node tools/film.mjs outdir w h every shot[,shot…] [from-to]   every=1 renders all frames, 24 renders one a second
+import { createRequire } from 'module'; import fs from 'fs'; const pw = createRequire(import.meta.url)('/opt/node22/lib/node_modules/playwright'); const [out, w, h, every, names, q = '2'] = process.argv.slice(2); fs.mkdirSync(out, { recursive: true });
+const b = await pw.chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const p = await b.newPage({ viewport: { width: +w, height: +h } }); p.setDefaultTimeout(0); const seen = new Set();
+p.on('console', m => { const t = m.text(); if (!/GPU stall|GL Driver|AudioContext/.test(t) && m.type() !== 'log' && !seen.has(t)) { seen.add(t); console.log('[' + m.type() + ']', t.slice(0, 900)); } }); p.on('pageerror', e => { if (!seen.has(e.message)) { seen.add(e.message); console.log('[pageerror]', e.message, (e.stack || '').split('\n').slice(1, 5).join(' | ')); } });
+for (const n of names.split(',')) {
+  await p.goto(`file://${process.env.BUILD || '/home/user/lull/build/index.html'}?manual=1&q=${q}`); await p.waitForFunction('window.L&&window.L.ready', null, { timeout: 110000 }); await p.addScriptTag({ path: 'trailer/shots.js' });
+  const cut = JSON.parse(fs.readFileSync('trailer/edit.json')).cuts.find(c => c.s === n), [I, N] = await p.evaluate(([n, c]) => FILM.start(n, c), [n, cut]), t0 = Date.now(); let k = 0; for (let f = 0; f < N; f++) { const d = await p.evaluate(([f, r]) => FILM.frame(f, r), [f, f >= I && f % +every === 0]); if (d) { fs.writeFileSync(`${out}/${n}_${String(f).padStart(4, '0')}.jpg`, Buffer.from(d.split(',')[1], 'base64')); k++; } }
+  fs.writeFileSync(`${out}/${n}.json`, await p.evaluate(() => JSON.stringify(FILM.rec()))); console.log(n, N, 'frames', k, 'drawn', ((Date.now() - t0) / 1000 / Math.max(k, 1)).toFixed(2), 's each');
+} await b.close();
